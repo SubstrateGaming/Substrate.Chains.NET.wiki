@@ -30,6 +30,12 @@
 
 ***
 
+### Ecosystem:
+
+* **Vara**
+
+***
+
 ### Remember:
 
 * SubstrateGaming is an open-source project.
