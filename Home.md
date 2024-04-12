@@ -17,6 +17,10 @@
 * **Tutorials:**
   * Setting up SubstrateGaming
   * Creating your first game contract
+* **DEMO Game Example:**
+  * Introduction
+  * Tech Stack
+  * Code Snippets
 * **API:**
   * SubstrateGaming API overview
   * API reference
