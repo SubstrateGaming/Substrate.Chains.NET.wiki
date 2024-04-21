@@ -1,4 +1,4 @@
-# Substrate.Chains Wiki 
+# Vara Gaming and Substrate Gaming wiki 
 ## Table of Contents
 
 * [Home](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki)
