@@ -4,6 +4,6 @@
 * [Home](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki)
 * [Vara Network](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Vara)
   * [API  Overview](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/API-Overview)
-  * [Game Example](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/DEMO-Game-Example-%5BWIP%5D)
+  * [Vara Game Example](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/DEMO-Game-Example-%5BWIP%5D)
 * [Ecosystems](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Ecosystems)
 * [Useful links](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Useful-links)
