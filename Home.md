@@ -1,9 +1,19 @@
 # Welcome to Vara Gaming - A Substrate Gaming SDK”! 👋
 
-**Welcome to Substrate.Chains documentation page. This is the source of information for everyone who is looking for detailed information about Substrate and Substrate technology like [Vara Network](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Vara). Here you will find guides and developers documentation that will enable you to dive deeper into developing programs using modern Substrate technologies.**
+Welcome to Vara Network documentation page. This is the source of information for everyone who is looking for detailed information about [Vara](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Vara) or another Substrate technology. Here you will find guides and developers documentation that will enable you to dive deeper into Vara Network ecosystem.
 
 ![What_is_vara_png](https://miro.medium.com/v2/resize:fit:1358/0*qd7nq_KlmFPMEqHV)
 
+
+***
+
+### What is the Vara Network?
+
+Vara Network is a stand-alone layer-1 decentralized network built and running on top of Gear Protocol
+
+Gear Protocol is a Substrate-based programming platform that enables anyone to develop and run dApps in Vara Network as well as other networks powered by the Gear Protocol’s runtime and technology.
+
+The fast and scalable Vara Network, which is non-fork upgradable, provides an optimal platform for next-gen gaming, financial-based applications, and various experimental features, among others. Vara accommodates a wide range of modern use cases, making it an ideal environment for running diverse applications. Building on Vara Network suits developers already entrenched in Web3, as well as those transitioning from Web2 in search of a secure, efficient, and scalable platform for deploying their decentralized applications.
 ***
 
 ### What is the Substrate.Chains?
