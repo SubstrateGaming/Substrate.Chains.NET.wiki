@@ -1,6 +1,10 @@
 # Welcome to Vara Gaming - A Substrate Gaming SDK”! 👋
 
+
+
 **Welcome to Substrate.Chains documentation page. This is the source of information for everyone who is looking for detailed information about Substrate and Substrate technology like [Vara Network](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Vara). Here you will find guides and developers documentation that will enable you to dive deeper into developing programs using modern Substrate technologies.**
+
+![What_is_vara_png](https://miro.medium.com/v2/resize:fit:1358/0*qd7nq_KlmFPMEqHV)
 
 ***
 
