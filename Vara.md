@@ -59,3 +59,4 @@ VARA Blockchain is a layer-1 blockchain built on top of the Gear Protocol. It's 
 * You can use the standard Unity HTTP libraries to send requests to the VARA RPC API and receive responses.
 
 ***
+
