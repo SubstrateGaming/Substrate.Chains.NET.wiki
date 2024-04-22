@@ -3,10 +3,15 @@
 ### Vara
 
 * Creates games integrated with Substrate blockchain
-* Features:
-    * Decentralized economy
+* Core functionalities:
+    * Decentralized Applications (dApps)
+    * Smart Contracts
+    * Vara Token
     * In-game item ownership
     * Game asset management
+    * Security
+    * Innovation
+* Staking
 
 ### Substrate.NET Tools
 
