@@ -43,30 +43,24 @@ Substrate Gaming provides .NET SDK for the Polkadot Ecosystem. Fully open-source
 ## What can you find here?
 
 * **Ecosystems**
-  * Ecosystems overview
-* **Tutorials:**
-  * Setting up SubstrateGaming
-  * Creating your first game contract
+  * Vara Ecosystems overview
 * **API:**
-  * SubstrateGaming API overview
-  * API reference
+  * Vara API overview
+  * Vara API reference
 * **VARA DEMO Game Example**
   * Introduction
   * Tech Stack
   * Code Snippets
 * **SDK:**
-  * SDK overview
-  * SDK reference
-* **Resources:**
-  * SubstrateGaming blog
-  * Substrate Wiki
+  * Vara SDK overview
+  * Vara SDK reference
 
 ***
 
 ### Remember:
 
-* SubstrateGaming is an open-source project.
-* You can contribute to SubstrateGaming by:
+* Vara Network and Substrate is an open-source projects.
+* You can contribute to projects by:
   * Reporting bugs
   * Suggesting features
   * Writing code
