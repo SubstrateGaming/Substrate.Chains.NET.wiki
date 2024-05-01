@@ -42,19 +42,6 @@ If you are:
 
 ***
 
-### Main technologies using Substrate.Chains
-* [Vara Network](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Vara)
-* [Polkadot](https://github.com/PolkadotPlay/Polkadot.Unity.SDK)
-* [Gear](https://www.gear-tech.io/) 
-***
-
-### What is the Substrate Gaming?
-
-SubstrateGaming is a game development platform built on Substrate. It allows developers to create open-source games that are decentralized, censorship-resistant, and owned by players.
-Substrate Gaming provides .NET SDK for the Polkadot Ecosystem. Fully open-source, providing a ready-to-hack package for substrate-based chains and more.
-
-***
-
 ## What can you find here?
 
 * **Ecosystems**
@@ -72,7 +59,7 @@ Substrate Gaming provides .NET SDK for the Polkadot Ecosystem. Fully open-source
 
 ***
 
-### Remember:
+## Remember:
 
 * Vara Network and Substrate is an open-source projects.
 * You can contribute to projects by:
@@ -80,3 +67,8 @@ Substrate Gaming provides .NET SDK for the Polkadot Ecosystem. Fully open-source
   * Suggesting features
   * Writing code
 
+***
+
+## Join our community 🙌:
+* **Discord:** (in progress)
+* **Telegram:** (in progress)
