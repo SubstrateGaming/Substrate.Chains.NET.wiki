@@ -22,7 +22,7 @@ Key advantages of Vara Network include:
 * **Decentralized governance:** VARA Network utilizes a voting-based governance model, where VARA token holders influence the network's development.
 * **Growing ecosystem:** Vara Network actively fosters a dApps community, offering tools and resources for developers.
 
-**Vara Network** is not just a platform; it's an **opportunity** to create groundbreaking dApps that can transform the world.
+**Vara Network** is not just a platform, it's an **opportunity** to create groundbreaking dApps that can transform the world.
 
 If you are:
 
