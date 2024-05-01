@@ -72,3 +72,4 @@ If you are:
 ## Join our community 🙌:
 * **Discord:** (in progress)
 * **Telegram:** (in progress)
+* **Twitter:** (in progress)
