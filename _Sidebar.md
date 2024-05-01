@@ -9,7 +9,7 @@
 
 ***
 * [Vara Game Example](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/DEMO-Game-Example-%5BWIP%5D)
-
+* [Vara Game Features](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Vara-Game-Features)
 
 ***
 
