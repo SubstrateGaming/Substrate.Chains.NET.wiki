@@ -5,6 +5,8 @@ Welcome to Vara Network documentation page. This is the source of information fo
 ![What_is_vara_png](https://miro.medium.com/v2/resize:fit:1358/0*qd7nq_KlmFPMEqHV)
 
 
+
+
 ***
 
 ### What is the Vara Network?
