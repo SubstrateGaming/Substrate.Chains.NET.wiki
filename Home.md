@@ -6,7 +6,7 @@ Welcome to Vara Network documentation page. This is the source of information fo
 
 ***
 
-### What is the Vara Network?
+## What is the Vara Network?
 
 **Vara Network**: A Platform for the Decentralized Future
 
