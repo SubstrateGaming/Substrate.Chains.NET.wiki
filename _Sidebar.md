@@ -3,8 +3,14 @@
 
 * [Home](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki)
 * [Vara Network](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Vara)
+  * [Ecosystems](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Ecosystems)
   * [Vara API Overview](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/API-Overview)
-  * [Vara Game Example](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/DEMO-Game-Example-%5BWIP%5D)
   * [Vara connect to Unity](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Vara#how-to-connect-a-net-library-to-vara-in-unity)
-* [Ecosystems](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Ecosystems)
+
+***
+* [Vara Game Example](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/DEMO-Game-Example-%5BWIP%5D)
+
+
+***
+
 * [Useful links](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Useful-links)
