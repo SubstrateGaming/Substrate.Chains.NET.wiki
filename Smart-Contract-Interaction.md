@@ -1,1 +1,1 @@
-### How to interact your smart contract using this SKD
+### How to interact your smart contract using this SDK
