@@ -1,7 +1,6 @@
 ## How to Connect a .NET Library to VARA in Unity
 
-**There is currently no official documentation or libraries for connecting .NET libraries to VARA in Unity.**
-**However, there are a few workarounds you can try:**
+**Here are the main ways you can connect a library to Unity:**
 
 1. **Using NuGet:** 
 
