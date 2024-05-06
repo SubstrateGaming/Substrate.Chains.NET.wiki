@@ -14,7 +14,6 @@ public static string AccountParams(Substrate.Vara.NET.NetApiExt.Generated.Model.
                         key});
         }
 ```
-This will copy all dependencies to your local folder and you can simply drag and drop them into your Plugins folder in Unity.
 
 * **Ability to send monetary assets between users**
 ```cs
