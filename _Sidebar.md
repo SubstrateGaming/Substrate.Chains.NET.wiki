@@ -8,6 +8,7 @@
   * [Contract Interaction](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Smart-Contract-Interaction)
 * [Gear](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Gear)
   * [Gear Features](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Gear-Features)
+[Get start to using Vara](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Get-start-to-using-Vara-Network!)
 * [Vara connect to Unity](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Vara#how-to-connect-a-net-library-to-vara-in-unity)
 ***
 * [Vara Game Example](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/DEMO-Game-Example-%5BWIP%5D)
