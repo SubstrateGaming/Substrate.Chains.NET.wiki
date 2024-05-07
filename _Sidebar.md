@@ -9,7 +9,7 @@
     * [Gear Introducion](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Gear)
     * [Gear Features Overview](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Gear-Features)
   * [First Steps in Vara](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/First-Steps)
-    * [Vara Environment](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Environment)
+    * [Configuration Outline](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Configuration-Outline)
     * [Local blockchain](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Local-blockchain)
     * [Local blockchain development](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Local-blockchain-development)
     * [Game engine сonfiguration](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Game-engine-сonfiguration)
