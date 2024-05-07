@@ -17,7 +17,7 @@
     * [Events and main thread](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Main-thread)
    * [Extension and Dependencies](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Extension-and-Dependencies)
    * [Scripts](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Script-Reference)
-   * [Vara Projects](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Vara-Projects)
+   * [Applications Built on Vara Network SDK](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Applications-Built-on-Vara-Network-SDK)
     * [Contract Interaction](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Smart-Contract-Interaction)
     * [Vara Game Features](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Vara-Game-Features)
     * [Vara Game Example](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/DEMO-Game-Example-%5BWIP%5D)
