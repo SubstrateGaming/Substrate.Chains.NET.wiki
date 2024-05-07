@@ -12,6 +12,7 @@
     * [First Steps in Vara](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/First-Steps)
       * [Vara Environment](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Environment)
       * [Local blockchain](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Local-blockchain)
+      * [Local blockchain development](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Local-blockchain-development)
       * [Vara connect to Unity](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Connect-a-.NET-Library-to-VARA-in-Unity)
       * [Unity Configuration](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Unity-Configuration)
       * [Call creation](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Call-creating)
