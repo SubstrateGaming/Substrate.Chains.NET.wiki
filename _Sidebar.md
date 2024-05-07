@@ -14,7 +14,7 @@
       * [Local blockchain](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Local-blockchain)
       * [Vara connect to Unity](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Connect-a-.NET-Library-to-VARA-in-Unity)
       * [Unity Configuration](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Unity-Configuration)
-      * [Call creating](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Call-creating)
+      * [Call creation](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Call-creating)
       * [Main thread](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Main-thread)
     * [Extension and Dependencies](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Extension-and-Dependencies)
     * [Scripts](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Script-Reference)
