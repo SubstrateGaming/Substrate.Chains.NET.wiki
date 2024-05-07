@@ -14,7 +14,7 @@
       * [Local blockchain](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Local-blockchain)
       * [Local blockchain development](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Local-blockchain-development)
       * [Game engine сonfiguration](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Game-engine-сonfiguration)
-      * [Call creation](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Call-creating)
+      * [Call creation](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Call-creation)
       * [Events and main thread](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Main-thread)
     * [Extension and Dependencies](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Extension-and-Dependencies)
     * [Scripts](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Script-Reference)
