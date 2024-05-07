@@ -3,7 +3,7 @@
 
 * [Home](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki)
   * [Substrate Overview](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Substrate-Overview)
-  * [System Architecture](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/System-Architecture)
+    * [System Architecture](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/System-Architecture)
   * [Vara Network Introducion](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Vara)
     * [Vara Ecosystems](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Ecosystems)
     * [Gear Introducion](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Gear)
