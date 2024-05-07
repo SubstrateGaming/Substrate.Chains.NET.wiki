@@ -6,7 +6,7 @@
 * **Importing into Unity:**
   * Open your Unity project.
   * Import the downloaded SDK package.
-  * [Сonfigure your environment ](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Game-engine-configuration)
+  * [Сonfigure your environment ](https://github.com/SubstrateGaming/Substrate.Chains.NET/wiki/Game-engine-%D1%81onfiguration)
 
 
 ### Project Structure Overview:
